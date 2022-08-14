@@ -1,0 +1,34 @@
+Welcome to the soldier-monitoring-system-arduino wiki!
+https://lastminuteengineers.com/433mhz-rf-wireless-arduino-tutorial/
+
+https://fr.aliexpress.com/item/32436804963.html
+
+https://forum.arduino.cc/t/radiohead-servo/660092
+
+https://www.airspayce.com/mikem/arduino/RadioHead/classRHNRFSPIDriver.html
+
+https://www.airspayce.com/mikem/arduino/RadioHead/classRHGenericSPI.html
+
+https://www.airspayce.com/mikem/arduino/RadioHead/RHNRFSPIDriver_8h_source.html
+
+https://www.airspayce.com/mikem/arduino/RadioHead/classRHNRFSPIDriver.html#a4cf895ccfcf62c4fc7268fdc4c79c889
+
+https://www.airspayce.com/mikem/arduino/RadioHead/files.html
+
+https://www.airspayce.com/mikem/arduino/RadioHead/functions_enum.html
+
+https://www.airspayce.com/mikem/arduino/RadioHead/index.html
+
+iot ₽ https://mongoose-os.com/
+
+https://forum.arduino.cc/t/433mhz-transmitter-and-receiver-without-library/979327
+
+https://forum.arduino.cc/t/wire-h-conflict-with-virtualwire-softwareserial-and-rh_ask-h/403601
+
+https://www.gme.cz/data/attachments/dsh.772-146.1.pdf
+
+https://forum.arduino.cc/t/solved-rf433mhz-doesnt-work/645642
+
+https://www.ibm.com/at-de/qradar/security-qradar-ndr
+
+
