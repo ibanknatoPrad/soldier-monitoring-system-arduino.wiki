@@ -32,3 +32,11 @@ https://forum.arduino.cc/t/solved-rf433mhz-doesnt-work/645642
 https://www.ibm.com/at-de/qradar/security-qradar-ndr
 
 
+https://github.com/nbremond77/hsh
+
+https://github.com/vlastahajek/RH_ASKTiny
+
+https://github.com/PaulStoffregen/RadioHead/blob/master/RH_ASK.h
+
+http://www.airspayce.com/mikem/arduino/RadioHead/
+
