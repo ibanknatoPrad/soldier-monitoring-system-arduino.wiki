@@ -47,4 +47,6 @@ https://ardupilot.org/
 
 https://ardupilot.org/dev/docs/building-for-erle-brain-2.html
 
+https://github.com/barionleg/ardupilot_wiki/wiki
+
 
