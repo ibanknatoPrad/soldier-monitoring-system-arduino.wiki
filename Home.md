@@ -52,3 +52,5 @@ https://github.com/barionleg/ardupilot_wiki/wiki
 d'bA℞ge©i
 
 https://github.com/orgs/sparkfun/repositories
+
+https://www.cambridge.org/core/journals/apsipa-transactions-on-signal-and-information-processing/article/audiotoscore-singing-transcription-based-on-a-crnnhsmm-hybrid-model/0AE8AEECB24DC3D9B689459E11DDA03F#
