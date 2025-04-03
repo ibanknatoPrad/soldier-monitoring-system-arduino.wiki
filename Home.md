@@ -1,4 +1,11 @@
-Welcome to the soldier-monitoring-system-arduino wiki!
+[Welcome to the soldier-monitoring-system-arduino wiki!
+](https://github.com/ibanknatoPrad/soldier-monitoring-system-arduino/wiki/Home/)
+
+https://ibanknatoprad.github.io/soldier-monitoring-system-arduino/displaystatus.html
+
+![image](https://github.com/user-attachments/assets/6fc16ab0-54ef-4c0c-b6d5-14d127a775bd)
+
+
 https://lastminuteengineers.com/433mhz-rf-wireless-arduino-tutorial/
 
 https://fr.aliexpress.com/item/32436804963.html
