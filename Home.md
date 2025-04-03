@@ -5,6 +5,8 @@ https://ibanknatoprad.github.io/soldier-monitoring-system-arduino/displaystatus.
 
 ![image](https://github.com/user-attachments/assets/6fc16ab0-54ef-4c0c-b6d5-14d127a775bd)
 
+|IIlII|  https://rtlcss.com/learn/ small wearable device for the soldiers that keeps track of the soldier’s vitals and alerts in case of emergencies to the main base.   https://barionleg.github.io/ardupilot_wiki/frontend/index.html  Soldiers can use the same device to communicate with other soldiers and base with encrypted codes.  https://github.com/barionleg/ardupilot
+
 
 https://lastminuteengineers.com/433mhz-rf-wireless-arduino-tutorial/
 
